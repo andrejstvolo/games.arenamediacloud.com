@@ -1,0 +1,43 @@
+{
+    "games": [
+        {
+            "id": "game_001",
+            "league": "basketball",
+            "league_name": "RKL",
+            "home_team": {
+                "id": "team_001",
+                "name": "Eagles",
+                "logo": "/assets/logos/eagles.png",
+                "score": 0
+            },
+            "away_team": {
+                "id": "team_002",
+                "name": "Hawks",
+                "logo": "/assets/logos/hawks.png",
+                "score": 0
+            },
+            "status": "scheduled",
+            "start_time": "2024-03-20T19:00:00Z",
+            "venue": "Sports Arena 1",
+            "stream_key": "",
+            "broadcast_urls": {
+                "youtube": "",
+                "facebook": "",
+                "twitch": ""
+            },
+            "overlays": {
+                "score_bug": true,
+                "player_lineup": true,
+                "team_stats": true
+            },
+            "issues": [],
+            "highlights": [],
+            "analytics": {
+                "peak_viewers": 0,
+                "average_viewers": 0,
+                "total_watch_time": 0,
+                "engagement_rate": 0
+            }
+        }
+    ]
+} 
